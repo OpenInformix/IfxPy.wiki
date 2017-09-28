@@ -53,6 +53,7 @@
 * [IfxPy.table_privileges](#IfxPytable_privileges)
 * [IfxPy.tables](#IfxPytables)
 
+###IfxPyactive
 ### IfxPy.active ###
 `bool IfxPy.active(IFXConnection connection)`
 
