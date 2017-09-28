@@ -1,8 +1,8 @@
 
-## API Description for the Informix IfxPy driver (Advanced native extension module) #
+### IfxPy: Advanced Native Extension Module
 
-Table of Contents
------------------
+#### API Description Table of Contents
+--------------------------------------
 * [IfxPy.active](#IfxPyactive)
 * [IfxPy.autocommit](#IfxPyautocommit)
 * [IfxPy.bind_param](#IfxPybind_param)
